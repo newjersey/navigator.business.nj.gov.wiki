@@ -1,9 +1,9 @@
 Welcome to the **business.nj.gov** wiki!
 
-🚀 [View the staging site](https://dev.d3v9e9ms5ulsh2.amplifyapp.com/)
+🚀  [View the staging site](https://dev.d3v9e9ms5ulsh2.amplifyapp.com/)
 
-🗂️ [Backlog board](https://github.com/newjersey/business.nj.gov/projects/1)
+🗂️  [Backlog board](https://github.com/newjersey/business.nj.gov/projects/1)
 
-🔬 [Research board](https://github.com/newjersey/business.nj.gov/projects/2)
-
-🎨 [Figma designs](https://www.figma.com/files/project/23724667/Business-First-Stop)
+🔬  [Research board](https://github.com/newjersey/business.nj.gov/projects/2)
+ 
+🎨  [Figma designs](https://www.figma.com/files/project/23724667/Business-First-Stop)
