@@ -176,8 +176,9 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 ## Validating and saving changes
 1. When you're done with the content, copy the *entire file contents* and visit this [JSON validator site](https://jsonlint.com/)
 2. Paste the file contents and click `Validate JSON`. If it's valid, you're good. If not, it will highlight the line with the problem. The bottom of this document is a cheatsheet for common JSON problems.
-3. Make sure the JSON in the GitHub editor is the valid version. In the "Commit" box at the bottom, add some descriptive text to explain the change. If it's relevant to a story, put the number in brackets in the message. For example: *Add new tax registration task [#55]*
-4. Click the green "Commit" button
+3. Visit this [JSON prettifier site](https://jsonformatter.org/json-pretty-print). Paste the valid JSON on the left and click "Make Pretty" in the middle of the screen. Replace your contents with the pretty-printed contents it generates on the right.
+4. Make sure the JSON in the GitHub editor is the valid, pretty version. In the "Commit" box at the bottom, add some descriptive text to explain the change. If it's relevant to a story, put the number in brackets in the message. For example: *Add new tax registration task [#55]*
+5. Click the green "Commit" button
 
 # Notes
 
