@@ -7,3 +7,7 @@ Welcome to the **business.nj.gov** wiki!
 🔬  [Research board](https://github.com/newjersey/business.nj.gov/projects/2)
  
 🎨  [Figma designs](https://www.figma.com/files/project/23724667/Business-First-Stop)
+
+## Guides
+
+[How to add/edit roadmap content](https://github.com/newjersey/business.nj.gov/wiki/Adding-a-new-industry-type-roadmap)
