@@ -1,5 +1,3 @@
-# Changing / Adding Content
-
 ## Step 1 - Find the directory
 
 Navigate to the correct place [in the roadmap directory](https://github.com/newjersey/business.nj.gov/tree/dashboard/web/roadmaps)
