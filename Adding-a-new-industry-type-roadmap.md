@@ -33,6 +33,7 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 # File structure Quick Reference
 
 ## Add-Ons
+[View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Add-Ons)
 
 ```
 [
@@ -43,9 +44,9 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
   }
 ]
 ```
-[View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Add-Ons)
 
 ## Modifications
+[View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Modifications)
 
 ```
 [
@@ -56,12 +57,10 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
     "content": "<content here>"
   }
 ]
-[View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Modifications)
-
 ```
 
 ## Tasks
-
+[View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Tasks)
 ```
 {
   "id": "<task id (matches filename, without .json)>",
@@ -80,7 +79,6 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 }
 
 ```
-[View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Tasks)
 
 
 # Finding IDs
