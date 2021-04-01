@@ -1,6 +1,6 @@
 # Changing / Adding Content
 
-## Find the directory
+## Step 1 - Find the directory
 
 Navigate to the correct place [in the roadmap directory](https://github.com/newjersey/business.nj.gov/tree/dashboard/web/roadmaps)
 
@@ -11,19 +11,19 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 - If the situation calls for changing an existing Task's default text, choose `modifications`
 - If you want to change the generic roadmap, choose `generic`
 
-## If changing a file
+## Step 2a - If changing a file
 
 1. Click the file you want to change
 2. Click the edit icon on the right side of the screen
 3. Change the content or add new content to the file. Use the File Structure section above for reference.
 
-## If adding a new file
+## Step 2b - If adding a new file
 1. Start in the directory where the file should be added
 2. Click the `Add file` button near the top right. Choose "Create new file"
 3. Name your file.  Use hyphens to separate words (no spaces allowed) and end the name with the file format `.json`. **If it's an Add-On or Modification**: be descriptive about the situation in which it gets applied (ie, `home-contractor`). **If it's a task**: The file name should be the same as the ID.
 4. Add your content. Make sure it matches the structure for the directory that the file exists in - see the File Structure section above.
 
-## Validating and saving changes
+## Step 3 - Validating and saving changes
 1. When you're done with the content, copy the *entire file contents* and visit this [JSON validator site](https://jsonlint.com/)
 2. Paste the file contents and click `Validate JSON`. If it's valid, you're good. If not, it will highlight the line with the problem. The bottom of this document is a cheatsheet for common JSON problems.
 3. Visit this [JSON prettifier site](https://jsonformatter.org/json-pretty-print). Paste the valid JSON on the left and click "Make Pretty" in the middle of the screen. Replace your contents with the pretty-printed contents it generates on the right.
