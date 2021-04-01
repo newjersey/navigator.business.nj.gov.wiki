@@ -1,7 +1,7 @@
 Tasks should look like this:
 ```
 {
-  "id": "<task id>",
+  "id": "<task id (matches filename)>",
   "name": "<user-facing task name>",
   "description": "<user-facing task description>",
   "destination": {
