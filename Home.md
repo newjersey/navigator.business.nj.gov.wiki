@@ -10,4 +10,4 @@ Welcome to the **business.nj.gov** wiki!
 
 ## Guides
 
-[How to add/edit roadmap content](https://github.com/newjersey/business.nj.gov/wiki/Adding-a-new-industry-type-roadmap)
+[How to add/edit roadmap/task content](https://github.com/newjersey/business.nj.gov/wiki/Changing-or-Adding-Roadmaps-and-Tasks-Content)
