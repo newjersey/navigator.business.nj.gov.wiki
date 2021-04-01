@@ -150,7 +150,9 @@ An example Task file with no data in the optional fields:
 }
 ```
 
-# Step IDs Reference
+# Finding IDs
+
+## Step ID Reference
 
 **Step 1 - Create a Business Plan**
 id: `create-business-plan`
@@ -163,6 +165,10 @@ id: `register-business`
 
 **Step 4 - Sign Your Lease and File Licenses & Local Permits**
 id: `lease-and-permits`
+
+## Task IDs
+
+Visit the [task directory](https://github.com/newjersey/business.nj.gov/tree/dashboard/web/roadmaps/tasks) and find the file that corresponds to the task you are referencing. It's filename is the task ID (if you remove the `.json` part). Additionally, if you open the task file, you can find its ID as a property at the top of the file.
 
 # Changing / Adding Content
 
