@@ -153,19 +153,15 @@ An example Task file with no data in the optional fields:
 # Step IDs Reference
 
 **Step 1 - Create a Business Plan**
-
 id: `create-business-plan`
 
 **Step 2 - Due Diligence**
-
 id: `due-diligence`
 
-**Step 3 - Form & Register Your Business**
-
+**Step 3 - Form & Register Your Business** 
 id: `register-business`
 
 **Step 4 - Sign Your Lease and File Licenses & Local Permits**
-
 id: `lease-and-permits`
 
 # Changing / Adding Content
