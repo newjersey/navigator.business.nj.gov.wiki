@@ -64,10 +64,9 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
   "id": "<task id (matches filename, without .json)>",
   "name": "<user-facing task name>",
   "description": "<user-facing task description>",
-  "destination": {
-    "name": "<user-facing destination for task>",
-    "link": "<destination URL of Start Application button>"
-  },
+  "destinationText": "<user-facing destination for task>",
+  "callToActionLink": "<destination URL of Call To Action button>",
+  "callToActionText": "<custom call to action text for button>",
   "to_complete_must_have": [
     "<user-facing dependency text>"
   ],
