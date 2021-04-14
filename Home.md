@@ -2,7 +2,7 @@ Welcome to the **business.nj.gov** wiki!
 
 🚀 🔧 [View the DEV site](https://dev.d3v9e9ms5ulsh2.amplifyapp.com/)
 
-🚀 🧱  [View the STAGING site](https://staging.d3v9e9ms5ulsh2.amplifyapp.com/
+🚀 🧱  [View the STAGING site](https://staging.d3v9e9ms5ulsh2.amplifyapp.com/)
 
 🗂️  [Backlog board](https://github.com/newjersey/business.nj.gov/projects/1)
 
