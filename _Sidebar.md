@@ -8,5 +8,7 @@ sprint 6: **7**
 
 sprint 7: **12**
 
+sprint 8: **9**
+
 **3-week average: 9**
 
