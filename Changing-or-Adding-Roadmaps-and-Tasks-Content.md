@@ -13,7 +13,7 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 
 1. Click the file you want to change
 2. Click the edit icon on the right side of the screen
-3. Change the content or add new content to the file. Use the File Structure section above for reference.
+3. Change the content or add new content to the file. Use the File Structure section below for reference.
 
 ## Step 2b - If adding a new file
 1. Start in the directory where the file should be added
@@ -50,9 +50,8 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 [
   {
     "step": "<step id>",
-    "task": "<task id>",
-    "type": "description_replace",
-    "content": "<content here>"
+    "taskToReplace": "<task id>",
+    "replaceWith": "<different task id>"
   }
 ]
 ```
@@ -60,21 +59,15 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 ## Tasks
 [View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Tasks)
 ```
-{
-  "id": "<task id (matches filename, without .json)>",
-  "name": "<user-facing task name>",
-  "description": "<user-facing task description>",
-  "destinationText": "<user-facing destination for task>",
-  "callToActionLink": "<destination URL of Call To Action button>",
-  "callToActionText": "<custom call to action text for button>",
-  "to_complete_must_have": [
-    "<user-facing dependency text>"
-  ],
-  "after_completing_will_have": [
-    "<user-facing outcome text>"
-  ]
-}
+---
+id: "<task id (matches filename)>"
+name: "<user-facing task name>"
+destinationText: "<optional user-facing destination for task>"
+callToActionLink: "<optional destination URL of Call To Action button>"
+callToActionText: "<optional custom call to action text for button>"
+---
 
+Task content here in markdown format
 ```
 
 
@@ -96,7 +89,7 @@ id: `lease-and-permits`
 
 ## Task IDs
 
-Visit the [task directory](https://github.com/newjersey/business.nj.gov/tree/dashboard/web/roadmaps/tasks) and find the file that corresponds to the task you are referencing. It's filename is the task ID (if you remove the `.json` part). Additionally, if you open the task file, you can find its ID as a property at the top of the file.
+Visit the [task directory](https://github.com/newjersey/business.nj.gov/tree/dashboard/web/roadmaps/tasks) and find the file that corresponds to the task you are referencing. It's filename is the task ID (if you remove the `.md` part). Additionally, if you open the task file, you can find its ID as a property at the top of the file.
 
 # Notes
 
@@ -104,6 +97,6 @@ When editing Add-Ons and Modifications, ensure that the task ID and step ID are 
 
 When adding a new Add-On or Modification, let Anne know afterwords. It will need some additional code before it shows up in the application.
 
-If you want to change the **generic** roadmap in `generic.json`:
+If you want to change the **generic** roadmap in `steps.json`:
 - Changing text (ie, what a description or title says) can be done in the same change process as above
 - Changing the *structure* (ie, adding or rearranging steps) - please talk to Anne about it first.
