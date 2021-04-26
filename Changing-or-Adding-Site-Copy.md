@@ -35,6 +35,8 @@ Which business industry can best describe your company?
 
 ## Roadmap - copy changes
 
+This is markdown (so it can have contextual info added, bold, links, etc) but content written here will be displayed in the larger subheader size that is currently on the roadmap page.
+
 ## `.ts` files - copy changes
 
 *Don't change the structure of these files*, but feel free to change anything in the right-hand value side of the "key": "value" pairs:
