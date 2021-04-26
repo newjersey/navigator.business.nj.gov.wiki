@@ -35,6 +35,6 @@ The ID of must match the filename of a file in the [contextual-information](http
 - ID (filename) of the contextual information document (without the .md)
 - backtick at the end
 
-To use the example file discussed above, it should be: ``Learn more about NAICS codes|naics-codes-learn-more``
+To use the example file discussed above, it should be: ` `Learn more about NAICS codes|naics-codes-learn-more` `
 
 4. When you're done, add a useful message in the textbox below "Commit new file" and click green Commit button
