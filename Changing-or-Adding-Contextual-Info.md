@@ -25,6 +25,15 @@ The ID of must match the filename of a file in the [contextual-information](http
 5. To check how it looks, use GitHub's "Preview" tab at the top of the editor.
 6. When you're done, add a useful message in the textbox below "Commit new file" and click green Commit button
 
+template:
+```
+---
+---
+
+Your content here
+```
+
+
 ## Steps to create new link to contextual info
 1. In GitHub, open the Markdown file you want to add the link to. This will be either in the [tasks folder](https://github.com/newjersey/business.nj.gov/tree/main/web/roadmaps/tasks) or somewhere in the [display-content folder](https://github.com/newjersey/business.nj.gov/tree/main/web/display-content)
 2. In the file, click the pencil icon (Edit) button near the top-right 
