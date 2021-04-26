@@ -32,3 +32,13 @@ Example without gray matter (note empty gray-matter section indicated by `---` l
 
 Which business industry can best describe your company?
 ```
+
+## Industry and LegalStructure - copy changes
+
+Don't change the structure of these files, but feel free to change anything in the right-hand value side of the "key": "value" pairs:
+
+```
+export const LegalStructureLookup: Record<LegalStructure, string> = {
+  "sole-proprietorship": "CHANGE ME TO ANYTHING",
+  ...
+```
