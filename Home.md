@@ -13,3 +13,7 @@ Welcome to the **business.nj.gov** wiki!
 ## Guides
 
 [How to add/edit roadmap/task content](https://github.com/newjersey/business.nj.gov/wiki/Changing-or-Adding-Roadmaps-and-Tasks-Content)
+
+[How to add/edit contextual info](https://github.com/newjersey/business.nj.gov/wiki/Changing-or-Adding-Contextual-Info)
+
+[How to edit site copy](https://github.com/newjersey/business.nj.gov/wiki/Changing-or-Adding-Site-Copy)
