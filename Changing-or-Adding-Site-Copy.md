@@ -1,10 +1,10 @@
 All of the editable site copy lives in [this directory](https://github.com/newjersey/business.nj.gov/tree/main/web/display-content).
 
 It contains the following:
-- `contextual-information` is the content for contextual info panels. See the detailed guide on how to use these in particular
-- `onboarding` contains a markdown file for the copy shown on each page of the onboarding flow. See below for more info.
-- `IndustryLookup` is a file that defines how each industry displays as human-readable text in the onboarding select and in the Grey Box on the roadmap page.
-- `LegalStructureLookup` is a file that defines how each legal structure displays as human-readable text in the onboarding select and in the Grey Box on the roadmap page.
+
+**`contextual-information`** is the content for contextual info panels. See the detailed guide on how to use these in particular
+
+Other folders such as **`roadmap`** and **`onboarding`** and so on contain files for the copy for these pages. There are two types of file, `.md` and `.ts`.  There are also `.ts` files at the top-level for copy that is not page-specific.
 
 ## Onboarding - copy changes
 
@@ -33,12 +33,30 @@ Example without gray matter (note empty gray-matter section indicated by `---` l
 Which business industry can best describe your company?
 ```
 
-## Industry and LegalStructure - copy changes
+## Roadmap - copy changes
 
-Don't change the structure of these files, but feel free to change anything in the right-hand value side of the "key": "value" pairs:
+## `.ts` files - copy changes
+
+*Don't change the structure of these files*, but feel free to change anything in the right-hand value side of the "key": "value" pairs:
 
 ```
 export const LegalStructureLookup: Record<LegalStructure, string> = {
   "sole-proprietorship": "CHANGE ME TO ANYTHING",
   ...
+```
+
+We have these files for individual pages as well as more general use-cases like the display text for completion tags.
+
+### NOTE: using template values
+
+Some of the values are "template values" which means they include variable text. For example, in the `OnboardingDefaults`:
+```
+stepXofYTemplate: "Step ${currentPage} of ${totalPages}",
+```
+
+You are welcome to change this value, however, do **not** change the name/format of the values in ${this notation}. Those are for the code so that it knows how to insert those values so that the step label changes.
+
+So you can rearrange if you want (like so), but do not change the `${}` bits:
+```
+stepXofYTemplate: "Out of ${totalPages} steps, you are on Step ${currentPage}",
 ```
