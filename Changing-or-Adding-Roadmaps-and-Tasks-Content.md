@@ -6,7 +6,7 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 
 - If you're changing the info that would show up on a Task page, or adding a task that does not yet exist, choose `tasks`
 - If you're adding or changing which tasks correspond to different situations (like "physical location" tasks), choose `add-ons`
-- If the situation calls for changing an existing Task's default text, choose `modifications`
+- If the situation calls for changing an existing Task's default content for a certain case, choose `modifications`
 - If you want to change the generic roadmap, choose `generic`
 
 ## Step 2a - If changing a file
