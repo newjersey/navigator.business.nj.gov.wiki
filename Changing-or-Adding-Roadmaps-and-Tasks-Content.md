@@ -18,7 +18,7 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 ## Step 2b - If adding a new file
 1. Start in the directory where the file should be added
 2. Click the `Add file` button near the top right. Choose "Create new file"
-3. Name your file.  Use hyphens to separate words (no spaces allowed) and end the name with the file format `.json`. **If it's an Add-On or Modification**: be descriptive about the situation in which it gets applied (ie, `home-contractor`). **If it's a task**: The file name should be the same as the ID.
+3. Name your file.  Use hyphens to separate words (no spaces allowed). **If it's an Add-On or Modification**: be descriptive about the situation in which it gets applied (ie, `home-contractor`) and end the name with the file format `.json`. **If it's a task**: The file name should be the same as the ID and end the name with the file format `.md`.
 4. Add your content. Make sure it matches the structure for the directory that the file exists in - see the File Structure section above.
 
 ## Step 3 - Validating and saving changes
