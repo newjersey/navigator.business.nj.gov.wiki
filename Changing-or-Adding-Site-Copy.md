@@ -4,7 +4,9 @@ It contains the following:
 
 **`contextual-information`** is the content for contextual info panels. See the detailed guide on how to use these in particular
 
-Other folders such as **`roadmap`** and **`onboarding`** and so on contain files for the copy for these pages. There are two types of file, `.md` and `.ts`.  There are also `.ts` files at the top-level for copy that is not page-specific.
+Other folders such as **`roadmap`** and **`onboarding`** and so on contain files for the copy for these pages. There are two types of file, `.md` and `.ts`.  
+
+There are also `.ts` files at the top-level for copy that is not page-specific.
 
 ## Onboarding - copy changes
 
