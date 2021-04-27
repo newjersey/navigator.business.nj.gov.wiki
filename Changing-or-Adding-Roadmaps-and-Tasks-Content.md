@@ -1,6 +1,6 @@
 ## Step 1 - Find the directory
 
-Navigate to the correct place [in the roadmap directory](https://github.com/newjersey/business.nj.gov/tree/dashboard/web/roadmaps)
+Navigate to the correct place [in the roadmap directory](https://github.com/newjersey/business.nj.gov/tree/main/web/roadmaps)
 
 [View detailed info about folder structure](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Folder-Structure)
 
@@ -93,7 +93,7 @@ id: `lease-and-permits`
 
 ## Task IDs
 
-Visit the [task directory](https://github.com/newjersey/business.nj.gov/tree/dashboard/web/roadmaps/tasks) and find the file that corresponds to the task you are referencing. It's filename is the task ID (if you remove the `.md` part). Additionally, if you open the task file, you can find its ID as a property at the top of the file.
+Visit the [task directory](https://github.com/newjersey/business.nj.gov/tree/main/web/roadmaps/tasks) and find the file that corresponds to the task you are referencing. It's filename is the task ID (if you remove the `.md` part). Additionally, if you open the task file, you can find its ID as a property at the top of the file.
 
 # Notes
 
