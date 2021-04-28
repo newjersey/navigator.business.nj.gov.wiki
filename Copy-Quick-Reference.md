@@ -1,6 +1,6 @@
 # Links to folders
-- [roadmaps/tasks folder]()
-- [general site copy folder]()
+- [roadmaps/tasks folder](https://github.com/newjersey/business.nj.gov/tree/main/web/roadmaps)
+- [general site copy folder](https://github.com/newjersey/business.nj.gov/tree/main/web/display-content)
 
 # Tasks Template
 
