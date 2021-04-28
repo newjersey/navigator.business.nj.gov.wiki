@@ -4,7 +4,7 @@
 
 # Tasks Template
 
-*Filename should be:* `task-id-all-lowercase-and-hyphenated.md`
+**Filename:** `task-id-all-lowercase-and-hyphenated.md`
 
 ```
 ---
