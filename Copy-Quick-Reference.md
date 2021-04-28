@@ -21,10 +21,66 @@ I am a paragraph text with a `contextual info|id-of-contextual-info` link in it.
 ||
 |---|
 | **Destination:** City Clerk |
+
+[I am an external link](www.nj.gov)
+```
+
+# Contextual Info
+
+Add it to any markdown file contents with: `` `contextual info|id-of-contextual-info` ``
+
+### Template
+
+**Filename:** `id-of-contextual-info.md`
+
+```
+---
+---
+
+### I am a header
+
+I am a **bolded** paragraph text with a `contextual info|id-of-contextual-info` link in it and [an external link](www.nj.gov) in it.
 ```
 
 # Add-Ons Template
 
+**Filename:** `home-contractor.json`
+
+```
+[
+  {
+    "step": "lease-and-permits",
+    "weight": 50,
+    "task": "floor-plan-approval-doh"
+  },
+  {
+    "step": "lease-and-permits",
+    "weight": 10,
+    "task": "food-safety-course"
+  }
+]
+```
+
 # Modifications Template
 
+**Filename:** `cosmetology.json`
+
+```
+[
+  {
+    "step": "due-diligence",
+    "taskToReplace": "check-site-requirements",
+    "replaceWith": "check-site-requirements-cosmetology"
+  }
+]
+```
+
 # Reminders
+
+When editing files with *template syntax* that looks like `${someWordsHere}`, do **not** change the name of that text, just rearrange the text around it. For example:
+```
+stepXofYTemplate: "Step ${currentPage} of ${totalPages}",
+```
+
+This **can** become `You are on step ${currentPage}` (example of changing the text, CORRECT)
+But **cannot** become `Step ${page} of ${somethingElse}` (example of changing the variable names, INCORRECT)
