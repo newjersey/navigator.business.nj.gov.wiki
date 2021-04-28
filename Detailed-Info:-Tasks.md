@@ -38,12 +38,10 @@ The syntax is to wrap any content that you want "boxed" on the screen as follows
 To be clear, you need all of those silly pipes and dashed lines around it. Sorry! It's the easiest way to hack markdown into customizing this styling for us.
 
 The vertical characters there are the *pipe* character, which is the shift+\ key on your keyboard (above enter key).
-So the whole thing is:
-```
-|| (two pipes on their own line)
-|---| (three dashes enclosed in a pipe on each side, own line)
-| content | (your content, as many lines as you want, with a pipe *and a space* on the front *and* end of it
-| content line 2 |
+So the whole thing is, line by line:
+- `||` (two pipes on their own line)
+- `|---|` (three dashes enclosed in a pipe on each side, own line)
+- `| content |` (your content, as many lines as you want, with a pipe *and a space* on the front *and* end of it
 ```
 
 ## Examples
