@@ -42,7 +42,6 @@ So the whole thing is, line by line:
 - `||` (two pipes on their own line)
 - `|---|` (three dashes enclosed in a pipe on each side, own line)
 - `| content |` (your content, as many lines as you want, with a pipe *and a space* on the front *and* end of it
-```
 
 ## Examples
 
