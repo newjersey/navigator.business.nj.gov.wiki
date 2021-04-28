@@ -39,7 +39,8 @@ Add it to any markdown file contents with: `` `contextual info|id-of-contextual-
 
 ### I am a header
 
-I am a **bolded** paragraph text with a `contextual info|id-of-contextual-info` link in it and [an external link](www.nj.gov) in it.
+I am a **bolded** paragraph text with a `contextual info|id-of-contextual-info` link in it
+and [an external link](www.nj.gov) in it.
 ```
 
 # Add-Ons Template
