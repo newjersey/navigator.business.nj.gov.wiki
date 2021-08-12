@@ -34,7 +34,8 @@ Welcome to the **business.nj.gov** wiki!
 
 ```
 ---
-id: "task-id-all-lowercase-and-hyphenated"
+id: "task-id-can-be-anything"
+urlSlug: "lowercase-hyphenated-will-show-in-browser"
 name: "The Name of the Task"
 callToActionLink: "www.example.com"
 callToActionText: "Read the Requirements"
@@ -96,8 +97,8 @@ and [an external link](www.nj.gov) in it.
 [
   {
     "step": "due-diligence",
-    "taskToReplace": "check-site-requirements",
-    "replaceWith": "check-site-requirements-cosmetology"
+    "taskToReplaceFilename": "check-site-requirements",
+    "replaceWithFilename": "check-site-requirements-cosmetology"
   }
 ]
 ```
