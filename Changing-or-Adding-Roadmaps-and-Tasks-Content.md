@@ -18,7 +18,7 @@ Navigate to the correct place [in the roadmap directory](https://github.com/newj
 ## Step 2b - If adding a new file
 1. Start in the directory where the file should be added
 2. Click the `Add file` button near the top right. Choose "Create new file"
-3. Name your file.  Use hyphens to separate words (no spaces allowed). **If it's an Add-On or Modification**: be descriptive about the situation in which it gets applied (ie, `home-contractor`) and end the name with the file format `.json`. **If it's a task**: The file name should be the same as the ID and end the name with the file format `.md`.
+3. Name your file.  Use hyphens to separate words (no spaces allowed). **If it's an Add-On or Modification**: be descriptive about the situation in which it gets applied (ie, `home-contractor`) and end the name with the file format `.json`. **If it's a task**: The file name should be descriptive (you'll reference it in the add-ons section of the roadmap) and end the name with the file format `.md`.
 4. Add your content. Make sure it matches the structure for the directory that the file exists in - see the File Structure section above.
 
 ## Step 3 - Validating and saving changes
@@ -42,7 +42,7 @@ In all cases:
   {
     "step": "<step id>",
     "weight": <number>,
-    "task": "<task id>"
+    "task": "<task filename>"
   }
 ]
 ```
@@ -54,8 +54,8 @@ In all cases:
 [
   {
     "step": "<step id>",
-    "taskToReplace": "<task id>",
-    "replaceWith": "<different task id>"
+    "taskToReplaceFilename": "<task filename WITHOUT .md>",
+    "replaceWithFilename": "<different task filename WITHOUT .md>"
   }
 ]
 ```
@@ -64,7 +64,8 @@ In all cases:
 [View detailed info](https://github.com/newjersey/business.nj.gov/wiki/Detailed-Info:-Tasks)
 ```
 ---
-id: "<task id (matches filename)>"
+id: "<task id (can be anything)>"
+urlSlug: "<hyphenated-phrase (will show in user's browser)>"
 name: "<user-facing task name>"
 destinationText: "<optional user-facing destination for task>"
 callToActionLink: "<optional destination URL of Call To Action button>"
@@ -91,13 +92,13 @@ id: `register-business`
 **Step 4 - Sign Your Lease and File Licenses & Local Permits**
 id: `lease-and-permits`
 
-## Task IDs
+## Task Filenames
 
-Visit the [task directory](https://github.com/newjersey/business.nj.gov/tree/main/web/roadmaps/tasks) and find the file that corresponds to the task you are referencing. It's filename is the task ID (if you remove the `.md` part). Additionally, if you open the task file, you can find its ID as a property at the top of the file.
+Visit the [task directory](https://github.com/newjersey/business.nj.gov/tree/main/web/roadmaps/tasks) and find the file that corresponds to the task you are referencing. Its filename is if you remove the `.md` part.
 
 # Notes
 
-When editing Add-Ons and Modifications, ensure that the task ID and step ID are spelled correctly and exist.
+When editing Add-Ons and Modifications, ensure that the task filename and step ID are spelled correctly and exist.
 
 When adding a new Add-On or Modification, let Anne know afterwords. It will need some additional code before it shows up in the application.
 
