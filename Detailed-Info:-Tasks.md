@@ -1,7 +1,8 @@
 Tasks should look like this:
 ```
 ---
-id: "<task id (matches filename)>"
+id: "<task id (can be anything)>"
+urlSlug: "<hyphenated-url (will show in user's browser)>"
 name: "<user-facing task name>"
 callToActionLink: "<optional destination URL of Call To Action button>"
 callToActionText: "<optional custom call to action text for button>"
@@ -12,7 +13,8 @@ Task content here in markdown format
 
 This is a **Markdown** file (file extension `.md`). It contains two sections. At the top of the file is pairs of labelled information enclosed in three dashes `---` on top and bottom. This is known as the files "gray matter" and can be thought of like its metadata: information here can be read by the code and used to build the page. Our task expects the following gray matter properties:
 
-- `id` is the constant ID of this task. **IMPORTANT** - this should match the filename and should NOT be changed.
+- `id` is the constant ID of this task. **IMPORTANT** - this should NOT be changed once set.
+- `urlSlug` should be hyphenated and lowercase and will be what shows in the browser address bar
 - `name` is the task title that the user sees
 - `callToActionLink` is the URL for the CTA button. This should be an empty quotation marks `""` if does not exist
 - `callToActionText` is the custom text for the CTA button. This should be an empty quotation marks `""` if does not exist (if there is a link but no CTA text, it will default to showing "Start Application")
@@ -49,6 +51,7 @@ An example Task file with all fields:
 ```
 ---
 id: "check-site-suitability"
+urlSlug: "check-site-suitability"
 name: "Check Site Suitability"
 callToActionLink: "https://www.njconsumeraffairs.gov/regulations/Chapter-28-Board-of-Cosmetology-and-Hairstyling.pdf"
 callToActionText: "Read the Requirements"
@@ -67,6 +70,7 @@ An example Task file with no data in the optional fields:
 ```
 ---
 id: "business-description"
+urlSlug: "business-description"
 name: "Business Description"
 callToActionLink: ""
 callToActionText: ""
