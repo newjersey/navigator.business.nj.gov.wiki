@@ -77,12 +77,12 @@ and [an external link](www.nj.gov) in it.
 ```
 [
   {
-    "step": "lease-and-permits",
+    "step": 4,
     "weight": 50,
     "task": "floor-plan-approval-doh"
   },
   {
-    "step": "lease-and-permits",
+    "step": 4,
     "weight": 10,
     "task": "food-safety-course"
   }
@@ -96,7 +96,6 @@ and [an external link](www.nj.gov) in it.
 ```
 [
   {
-    "step": "due-diligence",
     "taskToReplaceFilename": "check-site-requirements",
     "replaceWithFilename": "check-site-requirements-cosmetology"
   }
