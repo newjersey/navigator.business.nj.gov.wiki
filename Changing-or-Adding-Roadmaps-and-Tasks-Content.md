@@ -40,7 +40,7 @@ In all cases:
 ```
 [
   {
-    "step": "<step id>",
+    "step": <step number>,
     "weight": <number>,
     "task": "<task filename>"
   }
@@ -53,7 +53,6 @@ In all cases:
 ```
 [
   {
-    "step": "<step id>",
     "taskToReplaceFilename": "<task filename WITHOUT .md>",
     "replaceWithFilename": "<different task filename WITHOUT .md>"
   }
