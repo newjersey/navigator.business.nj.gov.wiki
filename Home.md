@@ -30,7 +30,7 @@ Welcome to the **business.nj.gov** wiki!
 
 ## Tasks Template
 
-**Filename:** `task-id-all-lowercase-and-hyphenated.md`
+**Filename:** `task-all-lowercase-and-hyphenated.md`
 
 ```
 ---
