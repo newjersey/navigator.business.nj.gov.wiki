@@ -27,8 +27,8 @@ Welcome to the **business.nj.gov** wiki!
 # Copy Edits - Quick Reference
 
 ## Links to folders
-- [roadmaps/tasks folder](https://github.com/newjersey/business.nj.gov/tree/main/web/roadmaps)
-- [general site copy folder](https://github.com/newjersey/business.nj.gov/tree/main/web/display-content)
+- [roadmaps/tasks folder](https://github.com/newjersey/business.nj.gov/tree/main/content/src/roadmaps)
+- [general site copy folder](https://github.com/newjersey/business.nj.gov/tree/main/content/src/display-content)
 
 ## Tasks Template
 
