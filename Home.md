@@ -1,6 +1,6 @@
 Welcome to the **business.nj.gov** wiki!
 
-🚀 🔧 [View the DEV site](https://dev.d1fxpe8xsdfr62.amplifyapp.com/)
+🚀 🔧 [View the DEV site](https://dev.navigator.business.nj.gov/)
 
 🚀 🧱  [View the STAGING site](https://staging.navigator.business.nj.gov/)
 
