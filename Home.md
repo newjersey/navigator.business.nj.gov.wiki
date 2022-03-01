@@ -6,11 +6,11 @@ Welcome to the **business.nj.gov** wiki!
 
 🚀 🎉  [View the PROD site](https://navigator.business.nj.gov/)
 
-🗂️  [Backlog board](https://github.com/newjersey/business.nj.gov/projects/1)
+🪨  [Milestones](https://github.com/newjersey/navigator.business.nj.gov/milestones)
 
-🔬  [Research board](https://github.com/newjersey/business.nj.gov/projects/2)
+🔬  [Discovery Board](https://github.com/newjersey/navigator.business.nj.gov/projects/2)
 
-🪨  [Milestones](https://github.com/newjersey/business.nj.gov/milestones)
+🗂️  [Sprint Delivery Board](https://github.com/newjersey/navigator.business.nj.gov/projects/1)
 
 🎨  [Figma designs](https://www.figma.com/files/project/23724667/Business-First-Stop)
 
