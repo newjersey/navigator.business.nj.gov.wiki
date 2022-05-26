@@ -14,6 +14,8 @@ Welcome to the **business.nj.gov** wiki!
 
 🎨  [Figma designs](https://www.figma.com/files/project/23724667/Business-First-Stop)
 
+🎨  [Story Book](https://www.figma.com/files/project/23724667/Business-First-Stop)
+
 🔐 [Deadlinks page](https://dev.d1fxpe8xsdfr62.amplifyapp.com/mgmt/deadlinks) (restricted-access)
 
 ## Detailed Guides
