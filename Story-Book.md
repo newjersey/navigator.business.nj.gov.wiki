@@ -1,5 +1,5 @@
 Completed Storybook Components
-- Tag Component (http://nj-bfs-design-storybook.s3-website-us-east-1.amazonaws.com/?path=/story/components-tag--standard)
+- [Tag Component](http://nj-bfs-design-storybook.s3-website-us-east-1.amazonaws.com/?path=/story/components-tag--standard) 
 
 
 
