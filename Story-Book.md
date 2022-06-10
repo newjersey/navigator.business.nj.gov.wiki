@@ -1,6 +1,10 @@
 ## Completed [Storybook](http://nj-bfs-design-storybook.s3-website-us-east-1.amazonaws.com/) Components
 - Tag Component
 
+
+
+
+
 ## Created Chores For The Following Component
 Cards
 - Opportunity Card
@@ -16,11 +20,22 @@ Horizontal Stepper
 
 Vertical Step Indicator
 
+Page Skeleton
+- Footer
+- Legal Message
+- Banner
+- BetaBar
+
 NavBar
 - Desktop
 - Landing
 - Mobile
 - Sidebar User Settings
+
+
+
+
+
 
 ## Have Not Created Chores For The Following Components
 Authentication
@@ -38,22 +53,17 @@ Dialog
 
 
 NJWDS
-- Banner
-- HeaderExtended
 - Hero
 - Single Column Container
 - Alert
 - Button
 - Sidebar Page Layout
 - Arrow Tooltip
-- BetaBar
+
 
 Other
 - Contextual Info Panel
 - Loading Indicator
-- Footer
-- Legal Message
-- Page Skeleton
 - Right Sidebar Layout
 - UserData Error Alert
 
@@ -72,5 +82,3 @@ Task
 - Task Header
 - Task Progress Dropdown
 - Task Sidebar Pay Layout
-
-
