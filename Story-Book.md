@@ -1,28 +1,41 @@
 ## Completed [Storybook](http://nj-bfs-design-storybook.s3-website-us-east-1.amazonaws.com/) Components
-- [Tag Component](http://nj-bfs-design-storybook.s3-website-us-east-1.amazonaws.com/?path=/story/components--tag-component) 
+- Tag Component
 
-
-## To be created
-Authentication
-- Self Reg Toast
-- Sign Up Modal
-- Sign Up Toast
-
-Dashboard
+## Created Chores For The Following Component
+Cards
 - Opportunity Card
-- UnGraduationBox
+- Landing Page Cards
+- Roadmap Sidebar Cards
 
 Dialog
 - Dialog One Button
 - Dialog Two BUtton
 - Dialog Zero Button
-- Congratulatory Dialog
+
+Horizontal Stepper
+
+Vertical Step Indicator
 
 NavBar
 - Desktop
 - Landing
 - Mobile
 - Sidebar User Settings
+
+## Have Not Created Chores For The Following Components
+Authentication
+- Self Reg Toast
+- Sign Up Modal
+- Sign Up Toast
+
+Dashboard
+- UnGraduationBox
+
+Dialog
+
+- Congratulatory Dialog
+
+
 
 NJWDS
 - Banner
@@ -31,10 +44,7 @@ NJWDS
 - Single Column Container
 - Alert
 - Button
-- Horizontal Stepper
 - Sidebar Page Layout
-- Tag
-- Vertical Step Indicator
 - Arrow Tooltip
 - BetaBar
 
@@ -46,8 +56,7 @@ Other
 - Page Skeleton
 - Right Sidebar Layout
 - UserData Error Alert
-Landing Page
-- Card
+
 
 Inputs?
 - Menu Option Selected
@@ -57,7 +66,6 @@ Roadmap
 - Filings Calendar
 - SectionAccordions
 - Mini Roadmap
-- Roadmap Sidebar Card
 
 Task
 - Task CTA
